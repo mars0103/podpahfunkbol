@@ -71,15 +71,14 @@ export default function KingsLeaguePage() {
         <div className="kl-bracket">
           <div className="kl-bracket-stage">
             <span>Quartas de final</span>
-            <div className="kl-bracket-slot">LOUD 1 × 5 PODPAH</div>
-            <div className="kl-bracket-slot is-pending">G3X × PODPAH</div>
+            <div className="kl-bracket-slot">PODPAH 9 × 4 DESIMPAIN</div>
           </div>
           <div className="kl-bracket-arrow" aria-hidden="true">
             →
           </div>
           <div className="kl-bracket-stage">
-            <span>Semifinal</span>
-            <div className="kl-bracket-slot is-pending">DESIMPAIN × PODPAH</div>
+            <span>Semifinal · 30/11 · 18h</span>
+            <div className="kl-bracket-slot is-pending">PODPAH × FURIA FC</div>
           </div>
           <div className="kl-bracket-arrow" aria-hidden="true">
             →

@@ -1,41 +1,30 @@
 import crest from '../assets/vetorescudo.png'
 import desimpain from '../assets/desimpain.png'
-import g3x from '../assets/g3x.png'
-import loud from '../assets/loud.png'
+import furia from '../assets/escudo cinza.svg'
 
+// Kings Cup — fonte: BS9 (24/11/2026). Semifinais e final em 30/11/2026.
 export const MATCHES = [
   {
     id: 'm1',
-    competition: 'KINGS LEAGUE · QUARTAS',
-    date: '11 DE MAIO',
-    home: { name: 'LOUD', crest: loud },
-    away: { name: 'PODPAH FUNKBOL', crest },
-    homeScore: 1,
-    awayScore: 5,
+    competition: 'KINGS CUP · QUARTAS',
+    date: '24 DE NOVEMBRO',
+    home: { name: 'PODPAH FUNKBOL', crest },
+    away: { name: 'DESIMPAIN', crest: desimpain },
+    homeScore: 9,
+    awayScore: 4,
     played: true,
     highlight: false,
   },
   {
     id: 'm2',
-    competition: 'KINGS LEAGUE · SEMIFINAL',
-    date: '15 DE MAIO',
-    home: { name: 'DESIMPAIN', crest: desimpain },
-    away: { name: 'PODPAH FUNKBOL', crest },
+    competition: 'KINGS CUP · SEMIFINAL',
+    date: '30 DE NOVEMBRO · 18H',
+    home: { name: 'PODPAH FUNKBOL', crest },
+    away: { name: 'FURIA FC', crest: furia },
     homeScore: null,
     awayScore: null,
     played: false,
     highlight: true,
-  },
-  {
-    id: 'm3',
-    competition: 'KINGS LEAGUE · QUARTAS',
-    date: '11 DE MAIO',
-    home: { name: 'G3X', crest: g3x },
-    away: { name: 'PODPAH FUNKBOL', crest },
-    homeScore: null,
-    awayScore: null,
-    played: false,
-    highlight: false,
   },
 ]
 
