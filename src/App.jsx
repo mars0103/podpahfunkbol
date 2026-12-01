@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import Home from './pages/Home'
 import ElencoPage from './pages/ElencoPage'
 import KingsLeaguePage from './pages/KingsLeaguePage'
+import CampeaoPage from './pages/CampeaoPage'
 import ParceriasPage from './pages/ParceriasPage'
 import BlogPostPage from './pages/BlogPostPage'
 import BlogAdminPage from './pages/BlogAdminPage'
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/elenco" element={<ElencoPage />} />
         <Route path="/kings-league" element={<KingsLeaguePage />} />
+        <Route path="/campeao" element={<CampeaoPage />} />
         <Route path="/parcerias" element={<ParceriasPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
       </Route>

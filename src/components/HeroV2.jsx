@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import KingsLeagueTable from './KingsLeagueTable'
 import CRTWarp from './CRTWarp'
 import { DINO_POSES } from '../data/dinoPoses'
 import { GAME_TEAMS } from '../data/gameTeams'
 import { STAGES } from './game/footballEngine'
 import crest from '../assets/vetorescudo.png'
-import cardDraft from '../assets/cards/DRAFT VAZIO.png'
 import kingsLeagueLogo from '../assets/hero2/kingsleague-logo.png'
 import kingsCupLogo from '../assets/hero2/kingscup-logo.png'
 import kingsCupTrio from '../assets/hero2/kingscup-trio.png'
@@ -125,7 +124,7 @@ export default function HeroV2() {
             <div className="hero2-kingscup-logo">
               <img src={kingsCupLogo} alt="Kings Cup Brazil" />
             </div>
-            <p className="hero2-kingscup-line1">VEM AÍ A</p>
+            <p className="hero2-kingscup-line1">CAMPEÕES DA</p>
             <p className="hero2-kingscup-line2">KINGS CUP</p>
           </div>
 
@@ -137,17 +136,17 @@ export default function HeroV2() {
 
           <div className="hero2-bottom-bar" />
 
-          <div className="hero2-wildcard-inline">
-            <img className="hero2-wildcard-inline-crest" src={cardDraft} alt="" aria-hidden="true" />
+          <Link to="/campeao" className="hero2-wildcard-inline">
+            <img className="hero2-wildcard-inline-crest" src={crest} alt="" aria-hidden="true" />
             <div className="hero2-wildcard-inline-body">
-              <span className="hero2-wildcard-inline-eyebrow">Fique de olho</span>
-              <h3 className="hero2-wildcard-inline-title">Quem serão os novos Wildcards?</h3>
+              <span className="hero2-wildcard-inline-eyebrow">É campeão!</span>
+              <h3 className="hero2-wildcard-inline-title">Veja como foi o título</h3>
               <p className="hero2-wildcard-inline-text">
-                Um wildcard na Kings League é um jogador contratado diretamente pelo clube, sem
-                precisar passar pelo evento de seleção oficial (o draft).
+                Final nos pênaltis contra o Dendele e a primeira taça do Funkbol. Entre na página
+                do campeão.
               </p>
             </div>
-          </div>
+          </Link>
 
           {nextMatch && (
             <div className="hero2-nextmatch">

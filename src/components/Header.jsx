@@ -7,6 +7,7 @@ import { InstagramIcon, FacebookIcon, YoutubeIcon, SearchIcon, MenuIcon, CloseIc
 const NAV_LINKS = [
   { label: 'Notícias', to: '/#noticias' },
   { label: 'Elenco', to: '/elenco' },
+  { label: 'Campeões 🏆', to: '/campeao' },
   { label: 'Kings League', to: '/kings-league' },
   { label: 'PodpahChallenge', to: '/jogo' },
 ]
